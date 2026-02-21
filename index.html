@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta tags for character encoding and responsive design -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Title for the web page as required -->
+    <title>Ambo University - Department of Computer Science</title>
+    
+    <!-- Internal CSS for styling -->
+    <style>
+        /* General page styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: white;
+            color: black;
+        }
+        
+        /* Header styling */
+        header {
+            background-color: green;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        
+        }
+        
+        /* Navigation styling */
+        nav {
+            background-color: aqua;
+            padding: 10px;
+        }
+        
+        nav ul {
+            list-style-type: none;
+            display: flex;
+            justify-content: center;
+        }
+        
+        nav ul li {
+            margin: 0 15px;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        /* Main content area */
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        
+        /* Section styling */
+        section {
+            margin-bottom: 30px;
+            padding: 20px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        /* Footer styling */
+        footer {
+            background-color: green;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+        
+        /* Image styling */
+        .image-container {
+            text-align: center;
+            margin: 20px 0;
+        }
+        
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border: 2px solid #ddd;
+            border-radius: 5px;
+        }
+        
+        /* Table styling */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        
+        th {
+            background-color: #34495e;
+            color: white;
+        }
+        
+        /* Form styling */
+        .form-container {
+            background-color: #f9f9f9;
+            padding: 30px;
+            border-radius: 10px;
+            margin: 30px 0;
+        }
+        
+        .form-group {
+            margin-bottom: 15px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        
+        .form-group input, 
+        .form-group select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        
+        button {
+            background-color: #2c3e50;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        
+        button:hover {
+            background-color: #34495e;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header section with university name and department -->
+    <header>
+        <img src="Ambo.jpg" alt="Ambo University Logo">
+        <h1 style="color: white; font-size: 36px; text-align: center;">Ambo University Woliso Campus</h1>
+        <h2 style="color: silver; font-size: 28px; text-align: center;">Department of Computer Science</h2>
+        <p style="font-style: italic; text-align: center;">Web Programming Individual Assignment</p>
+    </header>
+
+    <!-- Navigation menu with internal links nav is the act of going to different place-->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about-me">About Me</a></li>
+            <li><a href="#university">University</a></li>
+            <li><a href="#department">Department</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#login">Login</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main content container -->
+    <div class="container">
+        <!-- Section 1: Home/Welcome -->
+        <section id="home">
+            <h1 style="color: black; text-align: center; font-size: 32px;">
+                Welcome to Computer Science Department
+            </h1>
+            <p style="text-align: justify; font-size: 18px; line-height: 1.8;">
+              Under Ambo Universiry <b> <em> Computer Science Department </em> </b> found in Institute of Technology Hachalu Hundessa campus. 
+              This department opened in under College of Natural Sceince at main campus. 
+              Today Computer Science department has staff with different academic ranks such as Professors, Assistant professors, lecturer, Assistant Lecturers and Graduate Assistant II.
+              The department also has Undergraduate and postgraduate students by Regular, Summer, and CEP programs.
+              Computer Science is an exciting, challenging and dynamic discipline. 
+              Computers form an integral part of every aspect of society and modern life. 
+              New computing technologies are introduced at an enormous rate and the Computer Science field develops and changes continually and rapidly. 
+              Consequently Computer Science has evolved into a dynamic and challenging field of study.
+            </p>
+            
+            <!-- Image with different alignment -->
+            <div class="image-container">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" 
+                     alt="Computer Science Department" 
+                     style="width: 80%; float: none; margin: 0 auto;">
+                <p style="text-align: center; font-style: italic; color: grey;">
+                    The Department of Computer Science - Where Innovation Meets Education
+                </p>
+            </div>
+        </section>
+
+       <!--Section 2: About Me -->
+        <section id="about-me">
+            <h2 style="color: blue; padding-bottom: 10px;">
+                About Me - The Developer
+            </h2>
+   
+            <div style="display: flex; align-items: flex-start; gap: 20px;">
+              <img src="dave" alt="Dawit Moa" style="width: 150px; height: auto;">
+             <div>
+                  <p style="font-size: 16px;">
+                      <strong>Name:</strong> Dawit Moa<br>
+                      <strong>ID:</strong> UGR/72913/16<br>
+                      <strong>Year:</strong> 3<sup>rd</sup> Year, 1<sup>st</sup> Semester<br>
+                      <strong>Program:</strong> Computer Science<br>
+                      <strong>Email:</strong> dawitmoa4@gmail.com<br>
+                      <strong>Academic Year:</strong> 2026/7 G.C
+                  </p>
+               </div>
+              </div>
+            <h3 style="color: blue;">Personal Background</h3>
+            <p style="font-family: 'Georgia', serif; font-size: 16px; text-align: justify;">
+                 My name is Dawit Moa Leta, i was born in 1995 E.C and
+                I live Meta Walkitte Woreda within family.
+                I am a passionate Computer Science student at Ambo University with a keen interest in 
+                <span style="color: purple; font-weight: bold;">web development</span>, 
+                <span style="color: purple; font-weight: bold;">artificial intelligence</span>, and 
+                <span style="color: purple; font-weight: bold;">software engineering</span>. 
+                I believe in using technology to solve real-world problems and make a positive impact on society.
+            </p>
+            
+            <h3 style="color: green;">My Interests</h3>
+            <!-- Unordered list for interests -->
+            <ul style="list-style-type: circle; margin-left: 30px;">
+                <li>Web Programming and Development</li>
+                <li>Mobile Application Development</li>
+                <li>Data Science and Machine Learning</li>
+                <li>Cybersecurity</li>
+                <li>Cloud Computing</li>
+            </ul>
+            <h3 style="color: green;">My Mission</h3>
+            <!-- Image with text wrapping -->
+            <div style="float: right; margin: 10px; border: 1px solid #ddd; padding: 5px;">
+                <img src="https://images.unsplash.com/photo-1522252234503-e356532cafd5?ixlib=rb-1.2.1&auto=format&fit=crop&w=300&q=80" 
+                     alt="Student Coding" 
+                     width="250">
+                <p style="text-align: center; font-size: 12px; ">Student Developer at Work</p>
+            </div>
+            
+            <p style="text-align: justify;">
+                My journey in computer science began with a fascination for how technology transforms lives. 
+                I enjoy creating web applications that are not only functional but also user-friendly and accessible.
+            </p>
+        </section>
+
+        <!-- Section 3: University Information -->
+        <section id="university">
+            <h2 style="color: blue; padding-bottom: 10px;">
+                About Ambo University
+            </h2>
+            <div>
+      
+            <p style="font-size: 17px; text-align: justify;">
+                <img style="font-size:  5px;" src="images.jpg" alt="Ambo University"> <br>
+               <strong> Ambo University </strong> is a public higher education institution in Ambo, Oromia, Ethiopia, with roots back to 1947 as an agricultural school, 
+               officially established as a university in 2011, 
+               offering diverse programs (undergrad, postgrad, PhD) across multiple campuses (Main, Hacalu Hundessa, Mamo Mezemer, Woliso) in fields like science, health, business, and agriculture, focusing on research, community service, and
+                contributing to national development with skilled lecturers and a commitment to quality education. 
+            </p>
+             
+                <h2 style="color: blue; padding-bottom: 10px;">
+                        About Ambo University Woliso Campus
+                 </h2>
+                 <div style="display: flex; align-items: flex-start; gap: 20px;">
+            <p style="font-size: 17px; text-align: justify;"> 
+                <img style="display: flex; align-items: flex-start; gap: 20px;" src="Waliso.png" alt="Woliso campus">
+                
+                <strong>Woliso campus</strong> is located at Waliso town, the capital of South West Shewa Zone. 
+                As the Zone is endowed with huge natural resources like Wonchi Lake, Bacho underground water, 
+                Melka Kunture Archeological sites and the likes, the campus is currently working on Truism Management and 
+                plans to excel in this field by expanding its outreach and integrating to Agriculture and Natural Resource Management.
+                
+                The campus currently runs 19 undergraduate programs and 7 postgraduate (Masters) programs on 
+                regular, evening, weekend and summer programs in multiple disciplines including: Business and Economics,
+                Governance and Law, Engineering and Technology, and Health. There are a total of 145 academic and 195 
+                administrative staffs currently working in the campus. The Campus aspires to be one of the full-fledged 
+                Higher Education Institutions in Ethiopia with a target of providing quality education, research and community services.
+
+              </p>
+            <h3 style="color: green;">University Vision</h3>
+            <p style="font-style: italic; text-align: center; background-color: ghostwhite; padding: 15px;">
+                To become a renowned, prestigious university of choice in Eastern Africa by 2030,
+                known for excellence in academics, research, and community engagement.
+            </p>
+            
+            <h3 style="color: green;">University Mission</h3>
+            <p style="text-align: justify; font-style: italic ; background-color: ghostwhite;">
+                 To serve society through discovering, developing, and applying knowledge; providing quality, cost-effective, and timely education; conducting research; offering training/consultancy; and delivering community services professionally and innovatively. 
+            </p>
+            
+            <!-- Ordered list for university facts -->
+            <h4 style="font-style: italic;">Key Facts about Ambo University:</h4>
+            <ul style="margin-left: 30px;">
+                <li>Established as a comprehensive university</li>
+                <li>Multiple campuses across different locations</li>
+                <li>Diverse academic programs</li>
+                <li>Strong focus on research and innovation</li>
+                <li>Active community engagement</li>
+            </ul>
+        </section>
+
+        <!-- Section 4: Department Information -->
+        <section id="department">
+            <h2 style="color: blue; padding-bottom: 10px;">
+                Department of Computer Science
+            </h2>
+                <div style="text-align: center;">
+                  <img style="padding: 10px;" src="images (1).jpg" alt="Computer Science Department photo">
+                  </div>
+            <h3 style="color: purple; ">History</h3>
+            <p style="text-align: justify;">
+                <b style="color: #3498db;">Computer Science Department </b> found in Institute of Technology Awaro campus. 
+                this depart,ent opened in …. under College of Natural Sceince at main campus.
+                Today Computer Science department has staff with different academic ranks such as
+                Professors, Assistant professors, lecturer, Assistant Lecturers and Graduate Assistant II.
+                The department also has Undergraduate and postgraduate students by Regular, Summer, and CEP programs.
+                Computer Science is an exciting, challenging and dynamic discipline. Computers form an integral part of every aspect of society and modern life.
+                New computing technologies are introduced at an enormous rate and the Computer Science field develops and changes continually and rapidly.
+                 Consequently Computer Science has evolved into a dynamic and challenging field of study.
+                Students in the course of their degree are exposed to the theoretical foundations in all areas of the field, 
+                gain an understanding of the principles that underlie development of systems, apply their knowledge on real life projects and
+                 acquire the necessary knowledge and skills to cope with the astonishing rate of change of the specific discipline.
+                The curriculum is in compliance with the already established standards proposed by international Computer Societies. 
+                Graduates are well equipped to successfully follow fulfilling career paths in many diverse areas of business and academia.
+            </p>
+            
+            <h3 style="color: green; font-size: 40px;">Department Vision</h3>
+            <p style="text-align: center; font-weight: bold; color: #2c3e50;">
+                To be a leading center of excellence in computer science education and research in East Africa.
+                To become a renowned institute in Africa, producing job-oriented, marketable professionals.
+            </p>
+            
+            <h3 style="color: green; font-size: 40px;">Department Mission</h3>
+            <p style="text-align: justify;">
+                To provide quality education in computer science, foster innovative research, 
+                and produce graduates who are technically competent, ethically grounded, 
+                and capable of addressing societal challenges through technology.
+            </p>
+            
+            <h3 style="color: orangered">Department Management</h3>
+            <!-- Table for department management -->
+            <table>
+                <thead>
+                    <tr>
+                        <th style="color: #e74c3c;">Position</th>
+                        <th style="color: #e74c3c;">Name</th>
+                        <th style="color: #e74c3c;">Responsibility</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Department Head</td>
+                        <td>Mr. Abdisa</td>
+                        <td>Overall department administration</td>
+                    </tr>
+                    <tr>
+                        <td>Academic Coordinator</td>
+                        <td>Mr. Dave Moa</td>
+                        <td>Curriculum and academic planning</td>
+                    </tr>
+                    <tr>
+                        <td>Lab Coordinator</td>
+                        <td>Mr. Dave Moa</td>
+                        <td>Computer lab management</td>
+                    </tr>
+                    <tr>
+                        <td>Student Advisor</td>
+                        <td>Mr. Dave Moa</td>
+                        <td>Student guidance and counseling</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Section 5: Programs and Student Batches -->
+        <section id="programs">
+            <h2 style="color: blue; ; padding-bottom: 10px;">
+                Academic Programs and Student Batches
+            </h2>
+            
+            <h3 style="color: orchid;">Programs Offered</h3>
+            <!-- Unordered list for programs -->
+            <ul style="list-style-type: circle; margin-left: 30px;">
+                <li>Bachelor of Science in Computer Science</li>
+                <li>Bachelor of Science in Civil Engineering</li>
+                <li>Bachelor of Science in Information Technology</li>
+                <li>Bachelor of Science in Information System</li>
+                <li>Bachelor of Science in Electrical Engineering</li>
+                <li>Master of Science in Computer Science (Coming Soon)</li>
+            </ul>
+            
+            <h3 style="color: orangered;">Current Student Batches</h3>
+            <!-- Table for student batches -->
+            <table>
+                <thead>
+                    <tr>
+                        <th style="color: #3498db;">Batch</th>
+                        <th style="color: #3498db;">Academic Year</th>
+                        <th style="color: #3498db;">Number of Students</th>
+                        <th style="color: #3498db;">Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2023 Batch</td>
+                        <td>2023/24</td>
+                        <td>_</td>
+                        <td>Freshman</td>
+                    </tr>
+                    <tr>
+                        <td>2024 Batch</td>
+                        <td>2024/25</td>
+                        <td>38</td>
+                        <td>2<sup>nd</sup> Year</td>
+                    </tr>
+                    <tr>
+                        <td>2025 Batch</td>
+                        <td>2025/26</td>
+                        <td>37</td>
+                        <td>3<sup>rd </sup>Year</td>
+                    </tr>
+                    <tr>
+                        <td>2026 Batch</td>
+                        <td>2026/27</td>
+                        <td>_</td>
+                        <td>4<sup>th </sup>Year</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <h3 style="color: orangered;">Course Structure (Sample)</h3>
+            <p style="text-align: justify;">
+                The Computer Science curriculum includes courses in programming, algorithms, 
+                data structures, databases, networking, web development, artificial intelligence,
+                Operating System ,and software engineering.
+            </p>
+        </section>
+
+        <!-- Section 6: Website Analysis (Static vs Dynamic Components) -->
+        <section>
+            <h2 style="color: blue; padding-bottom: 10px;">
+                Website Components Analysis
+            </h2>
+            
+            <h3 style="color: purple;">Analysis of Favorite Websites</h3>
+            <p style="text-align: justify;">
+                Below is an analysis of components found in popular websites like 
+                <a href="https://www.github.com" target="_blank" style="color: #e74c3c; text-decoration: none;">
+                    GitHub
+                </a> and 
+                <a href="https://www.stackoverflow.com" target="_blank" style="color: #e74c3c; text-decoration: none;">
+                    Stack Overflow
+                </a>:
+            </p>
+            
+            <!-- Table for website components analysis -->
+            <table>
+                <thead>
+                    <tr>
+                        <th style="color: #3498db;">Component Type</th>
+                        <th style="color: #3498db;">Examples</th>
+                        <th style="color: #3498db;">Technology Used</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Static Components</strong></td>
+                        <td>Logo, Navigation menu, Footer, Basic text content</td>
+                        <td>HTML, CSS</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Dynamic Components (Client-side)</strong></td>
+                        <td>Interactive forms, Dropdown menus, Image sliders</td>
+                        <td>JavaScript</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Dynamic Components (Server-side)</strong></td>
+                        <td>User authentication, Database queries, Content management</td>
+                        <td>PHP, ASP.NET, Node.js</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Java Applets</strong></td>
+                        <td>Legacy web applications, Educational tools</td>
+                        <td>Java</td>
+                    </tr>
+                    <tr>
+                        <td><strong>CGI Components</strong></td>
+                        <td>Form processing, Server-side scripts</td>
+                        <td>Perl, Python, Shell scripts</td>
+                    </tr>
+                    <tr>
+                        <td><strong>ASP Components</strong></td>
+                        <td>Enterprise web applications, Dynamic content</td>
+                        <td>ASP, ASP.NET</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <p style="font-style: italic; margin-top: 15px;">
+                Note: Modern websites typically use a combination of static and dynamic components 
+                to provide both fast loading times and interactive user experiences.
+            </p>
+
+        </section>
+
+        <!-- Section 7: Login Form  -->
+        <section id="login" class="form-container">
+            <h2 style="color: blue; padding-bottom: 10px; text-align: center;">
+                Student Login Portal
+            </h2>
+            
+            <p style="text-align: center; margin-bottom: 20px;">
+                Please enter your credentials to access the student portal
+            </p>
+            
+            <!--Login form -->
+            <form action="#" method="post" id="loginForm">
+                <div class="form-group">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username" 
+                           placeholder="Enter your username" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" 
+                           placeholder="Enter your password" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="gender">Gender:</label>
+                    <select id="gender" name="gender" required>
+                        <option value="disabled selected">Select your gender</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                        <option value="other">Other</option>
+                        <option value="prefer-not-to-say">Prefer not to say</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="department">Select Department:</label>
+                    <select id="department" name="department" required>
+                        <option >Select your department</option>
+                        <option >Computer Science</option>
+                        <option >software Engineering</option>
+                        <option >Information Technology</option>
+                        <option >Data Science</option>
+                        <option >Electrical Engineering</option>
+                        <option >Civil Engineering</option>
+                        <option >Mechanical Engineering</option>
+                        <option >Information Technology</option>
+                    </select>
+                </div>
+                
+                <div style="text-align: center;">
+                    <button type="submit">Login</button>
+                    <button type="reset" style="background-color: green; margin-left: 10px;">
+                        Reset Form
+                    </button>
+                </div>
+            </form>
+        </section>        
+    </div>
+
+    <!-- Footer section -->
+    <footer>
+        <p style="text-align: center; font-size: 16px;">
+            <img src="ambo.jpg" alt=""><br>
+
+            <strong>Department of Computer Science</strong><br>
+            Ambo University Woliso Campus<br>
+                Web Programming Individual Assignment<br>
+            CS 3<sup>rd</sup> Year, 1<sup>st</sup> Semester
+        </p>
+        
+        
+        
+       
+    </footer>
+
+    <!-- Simple JavaScript for form submission alert -->
+    <script>
+        // JavaScript for form submission
+        document.getElementById('loginForm').addEventListener('submit', function(event) {
+            event.preventDefault(); // Prevent actual form submission
+            
+            // Get form values
+            const username = document.getElementById('username').value;
+            const department = document.getElementById('department').value;
+            
+            // Display alert message
+            alert(`Form submitted successfully!\n\nUsername: ${username}\nDepartment: ${department}\n\n(Note: This is a demo. In a real application, data would be sent to a server.)`);
+            
+            // Reset form after submission
+            this.reset();
+        });
+    </script>
+</body>
+</html>
